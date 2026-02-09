@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "jspdf": "^3.0.3",
+    "mongoose": "^8.19.2"
+  }
+}
